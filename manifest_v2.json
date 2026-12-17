@@ -1,0 +1,68 @@
+{
+  "item": {
+    "id": "io.github.guoxinyang.cike",
+    "restype": "quick_app",
+    "name": "词课",
+    "description": "词课是一款离线高考词汇学习应用：每日一词，可标记「学会啦」或「我不会」，查看学习记录与生词本，还能进行每日挑战、挑战单词和收藏。\n\n标签：英语、背单词、高考、学习。",
+    "preview": [
+      "media/10490.png",
+      "media/10491.png",
+      "media/10492.png",
+      "media/10493.png",
+      "media/10489.png"
+    ],
+    "icon": "media/10495.png",
+    "cover": "media/10489.png",
+    "author": [
+      {
+        "name": "guoxinyang",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=RgoDakPv1ksPUapIRs5mQ5I6xRbh0mesB3zXecZSRBXIW1zlCAjGQ3vgy9LG2B4Ki&busi_data=eyJncm91cENvZGUiOiIxMTIxNDU0ODQ5IiwidG9rZW4iOiIvdjVzb244dHY2ckZFOFhPelRGVlJYR2NUZ2c2dWVpTWRIK0xPckpqaGkxemdNWENGeXlQK3Y0VThPTFNVTnJYIiwidWluIjoiMjk0MzcwMTU4OSJ9&data=ngnEf9WIJQmRNFthjMTd9IbmjPWBiD_ia79OemcC3MkK-4Ephz04cn9ph2aW-3kUDs4-TSeWakC7NWD2De4qhQ&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_RedmiWatch6.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_RedmiWatch6.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_RedmiWatch6.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_Band10Pro.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_Band10Pro.rpk",
+      "versionCode": 2
+    },
+    "xmws5": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_WatchS5.rpk",
+      "versionCode": 2
+    },
+    "xmws4": {
+      "version": "1.1.0",
+      "file_name": "downloads/词课_WatchS5.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
